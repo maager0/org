@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="«Учёба вместе» — студенческая инициатива ГУАП. Бесплатная платформа SUAIB для расписания, лабораторных работ, заданий и напоминаний.">
+  <meta name="theme-color" content="#f8f9fb">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Учёба вместе — студенческая инициатива ГУАП">
+  <meta property="og:description" content="Расписание, лабораторные работы, задания и напоминания на бесплатной платформе SUAIB.">
+  <title>Учёба вместе — студенческий проект ГУАП</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script defer src="./assets/config.js"></script>
+  <script defer src="./assets/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержимому</a>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="./">Учёба вместе<span aria-hidden="true">.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Меню</button>
+      <nav class="nav" id="site-nav" aria-label="Основная навигация">
+        <a href="#about">О проекте</a>
+        <a href="#features">Возможности</a>
+        <a href="#start">Как начать</a>
+        <a href="#feedback">Обратная связь</a>
+        <a href="#team">Команда</a>
+        <a class="button nav-platform" href="https://suaib.pages.dev">Открыть платформу</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Студенческая инициатива ГУАП</p>
+        <h1 id="hero-title">Всё по учёбе в одном месте.</h1>
+        <p class="intro">Расписание, лабораторные работы, задания и напоминания в одной бесплатной платформе. Мы хотим сделать организацию учёбы проще и удобнее для студентов.</p>
+        <div class="hero-actions">
+          <a class="button" href="https://suaib.pages.dev">Открыть платформу</a>
+          <a href="#about">Узнать больше</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="./assets/study.svg" width="448" height="352" alt="">
+      </div>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="shell split">
+        <div class="section-lead">
+          <h2 id="about-title">Почему мы создали<br class="wide-break"> «Учёбу вместе»</h2>
+          <p>Когда расписание на одном сайте, задание в чате, а материалы к лабораторной в общей папке, подготовка к занятиям начинается с поиска. Особенно трудно первокурсникам, которые ещё не знают, где что лежит.</p>
+        </div>
+        <div class="problem">
+          <ul class="problem-list">
+            <li>Информация об учёбе разбросана по разным источникам.</li>
+            <li>В потоке сообщений легко потерять задание или пропустить срок сдачи.</li>
+            <li>Приходится снова проверять чаты и расписание, чтобы заметить изменения.</li>
+          </ul>
+          <p class="solution">Мы объединяем основные инструменты организации учёбы на SUAIB. Платформа бесплатна для студентов.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section" id="features" aria-labelledby="features-title">
+      <div class="section-lead section-heading">
+        <h2 id="features-title">Всё необходимое для учёбы</h2>
+        <p>Платформу SUAIB уже можно открыть и попробовать. Вот как выглядят её основные разделы.</p>
+      </div>
+
+      <article class="showcase">
+        <div class="showcase-copy">
+          <h3 id="schedule-title">Расписание</h3>
+          <p>Посмотри, какие пары у твоей группы, во сколько они начинаются, где проходят и кто ведёт занятие.</p>
+        </div>
+        <figure class="showcase-media">
+          <a class="screenshot" href="./assets/schedule.webp" aria-label="Увеличить скриншот расписания" data-title="Расписание">
+            <img src="./assets/schedule-preview.webp" width="2102" height="1912" alt="Расписание группы в SUAIB с временем пар, аудиториями и именами преподавателей" loading="lazy" decoding="async">
+            <span class="zoom-mark" aria-hidden="true"></span>
+          </a>
+        </figure>
+      </article>
+
+      <article class="showcase showcase-reverse">
+        <div class="showcase-copy">
+          <h3 id="labs-title">Лабораторные работы</h3>
+          <p>Храни список работ по предметам, следи за сроками сдачи и отмечай, какие работы ещё предстоит сделать.</p>
+        </div>
+        <figure class="showcase-media">
+          <a class="screenshot" href="./assets/labs.webp" aria-label="Увеличить скриншот лабораторных работ" data-title="Лабораторные работы">
+            <img src="./assets/labs-preview.webp" width="2156" height="1832" alt="Список лабораторных работ в SUAIB, сгруппированный по предметам, со сроками и статусами" loading="lazy" decoding="async">
+            <span class="zoom-mark" aria-hidden="true"></span>
+          </a>
+        </figure>
+      </article>
+
+      <article class="showcase showcase-compact">
+        <div class="showcase-copy">
+          <h3 id="dashboard-title">Главная и задания</h3>
+          <p>На главной видны ближайшие пары и дедлайны. Отдельный список задач помогает собрать учебные дела и следить за сроками.</p>
+        </div>
+        <figure class="showcase-media">
+          <a class="screenshot" href="./assets/dashboard.webp" aria-label="Увеличить скриншот главной страницы" data-title="Главная страница SUAIB">
+            <img src="./assets/dashboard-preview.webp" width="3836" height="1976" alt="Главная страница SUAIB в выходной день. Видны блоки ближайших пар и дедлайнов" loading="lazy" decoding="async">
+            <span class="zoom-mark" aria-hidden="true"></span>
+          </a>
+          <figcaption>Главная SUAIB в выходной день.</figcaption>
+        </figure>
+      </article>
+
+      <article class="showcase showcase-reverse showcase-telegram">
+        <div class="showcase-copy">
+          <h3 id="telegram-title">Telegram-уведомления</h3>
+          <p>Бот напоминает о предстоящих занятиях и присылает расписание на следующий день. В меню есть расписание, лабораторные, задачи и настройки уведомлений.</p>
+          <a class="button button-outline" href="https://t.me/suaiexamsapp_bot">Открыть Telegram-бота</a>
+        </div>
+        <figure class="showcase-media">
+          <a class="screenshot phone" href="./assets/telegram.webp" aria-label="Увеличить скриншот Telegram-бота" data-title="Telegram-уведомления">
+            <img src="./assets/telegram.webp" width="904" height="988" alt="Сообщения в Telegram с напоминанием о паре, расписанием на завтра и меню бота" loading="lazy" decoding="async">
+            <span class="zoom-mark" aria-hidden="true"></span>
+          </a>
+        </figure>
+      </article>
+    </section>
+
+    <section class="section shaded" id="start" aria-labelledby="start-title">
+      <div class="shell">
+        <div class="section-heading"><h2 id="start-title">Как начать пользоваться</h2></div>
+        <ol class="sequence start-list">
+          <li>
+            <h3>Открой платформу</h3>
+            <p>Перейди на <a href="https://suaib.pages.dev">SUAIB</a> и создай личный аккаунт.</p>
+          </li>
+          <li>
+            <h3>Настрой учёбу</h3>
+            <p>Выбери расписание своей группы, если оно доступно, и добавь задания и лабораторные работы.</p>
+          </li>
+          <li>
+            <h3>Следи за сроками</h3>
+            <p>Смотри расписание, проверяй дедлайны и подключи уведомления в Telegram.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="shell section" id="feedback" aria-labelledby="feedback-title">
+      <div class="feedback split">
+        <div class="section-lead">
+          <h2 id="feedback-title">Помоги сделать учёбу удобнее</h2>
+          <p>С чем сложнее всего справляться в течение семестра? Мы хотим услышать студентов и собрать предложения по развитию платформы.</p>
+        </div>
+        <div class="feedback-action">
+          <p id="survey-status">Опрос готовится</p>
+          <a class="button" data-survey-link hidden>Пройти опрос</a>
+        </div>
+      </div>
+      <!-- Опубликованные результаты опроса можно добавить здесь после раздела обратной связи. -->
+    </section>
+
+    <section class="section shaded" aria-labelledby="impact-title">
+      <div class="shell split">
+        <div class="section-lead">
+          <h2 id="impact-title">Учёба должна быть проще</h2>
+        </div>
+        <dl class="features impact">
+          <div><dt>Доступность</dt><dd>Организовать учёбу можно бесплатно.</dd></div>
+          <div><dt>Адаптация</dt><dd>Первокурсникам проще найти нужное и освоиться в начале семестра.</dd></div>
+          <div><dt>Самостоятельность</dt><dd>Можно планировать учебные дела и следить за сроками сдачи.</dd></div>
+          <div><dt>Взаимопомощь</dt><dd>Одногруппники могут делиться расписанием и учебной информацией.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="shell section" aria-labelledby="plan-title">
+      <div class="section-lead section-heading">
+        <h2 id="plan-title">План развития</h2>
+        <p>Что мы собираемся делать дальше.</p>
+      </div>
+      <ol class="sequence plan-list">
+        <li>
+          <h3>Попробовать в ГУАП</h3>
+          <p>Проверить платформу с другими студентами ГУАП и собрать отзывы.</p>
+        </li>
+        <li>
+          <h3>Доработать платформу</h3>
+          <p>Учесть отзывы и предложить платформу другим учебным группам ГУАП.</p>
+        </li>
+        <li>
+          <h3>Изучить опыт других вузов</h3>
+          <p>Выяснить, можно ли адаптировать платформу для других вузов Санкт-Петербурга.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="team section shaded" id="team" aria-labelledby="team-title">
+      <div class="shell split">
+        <div class="section-lead">
+          <h2 id="team-title">Команда</h2>
+        </div>
+        <dl class="roster">
+          <div><dt>Марина</dt><dd>Руководитель проекта</dd></div>
+          <div><dt>Богдан</dt><dd>Программист</dd></div>
+          <div><dt>Аня</dt><dd>Аналитик</dd></div>
+          <div><dt>Женя</dt><dd>Дизайнер интерфейса</dd></div>
+          <div><dt>Кирилл</dt><dd>Маркетолог-коммуникатор</dd></div>
+          <div><dt>Катя</dt><dd>Редактор-продюсер</dd></div>
+          <div><dt>Арсений</dt><dd>Специалист по тестированию и внедрению (QA)</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <div>
+        <p class="footer-name">Учёба вместе <span>· 2026</span></p>
+        <p>Студенческий учебный проект ГУАП по дисциплине ОРГ «Моя гражданская инициатива».</p>
+      </div>
+      <nav class="footer-links" aria-label="Ссылки проекта">
+        <a href="https://suaib.pages.dev">SUAIB</a>
+        <a href="https://t.me/suaiexamsapp_bot">Telegram-бот</a>
+        <a data-survey-link hidden>Пройти опрос</a>
+      </nav>
+    </div>
+  </footer>
+  <dialog class="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-bar">
+      <h2 id="lightbox-title"></h2>
+      <div class="lightbox-controls">
+        <button class="zoom-toggle" type="button" aria-pressed="false">Увеличить</button>
+        <form method="dialog">
+          <button class="lightbox-close" type="submit" autofocus>Закрыть</button>
+        </form>
+      </div>
+    </div>
+    <div class="lightbox-pane" tabindex="0" role="region" aria-label="Скриншот">
+      <img alt="">
+    </div>
+  </dialog>
+</body>
+</html>

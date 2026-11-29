@@ -73,15 +73,6 @@ if (typeof lightbox.showModal === "function") {
   lightbox.addEventListener("close", () => activeScreenshot?.focus({ preventScroll: true }));
 }
 
-const surveyUrl = URL.canParse(siteConfig.surveyUrl) ? new URL(siteConfig.surveyUrl) : null;
-if (surveyUrl && ["https://forms.yandex.ru", "https://forms.yandex.com"].includes(surveyUrl.origin)) {
-  for (const link of document.querySelectorAll("[data-survey-link]")) {
-    link.href = surveyUrl.href;
-    link.hidden = false;
-  }
-  document.querySelector("#survey-status").hidden = true;
-}
-
 if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
   const observer = new IntersectionObserver((entries) => {
     for (const { isIntersecting, target } of entries) {

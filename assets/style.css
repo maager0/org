@@ -182,16 +182,6 @@ h3 { font-size: 1.125rem; }
 .sequence li::marker { color: var(--blue); font-weight: 700; }
 .sequence p { max-width: 36ch; margin-top: 6px; }
 
-.feedback {
-  align-items: center;
-  padding: 24px;
-  border: 1px solid #d4e0f3;
-  border-radius: 14px;
-  background: #edf2fb;
-}
-.feedback-action { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
-#survey-status { color: var(--hover); font-weight: 600; }
-
 .features, .roster { border-top: 1px solid var(--rule); }
 .features > div, .roster > div {
   display: grid;
@@ -282,8 +272,6 @@ html:has(.lightbox[open]) { overflow: hidden; }
   .shell { width: min(100% - 72px, 1144px); }
   .header-inner { min-height: 68px; }
   .split { grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); gap: clamp(32px, 7vw, 96px); }
-  .feedback { padding: 32px; }
-  .feedback-action { justify-content: flex-end; }
   .section { padding-block: 68px; }
   .showcase {
     grid-template-columns: minmax(0, .67fr) minmax(0, 1fr);
